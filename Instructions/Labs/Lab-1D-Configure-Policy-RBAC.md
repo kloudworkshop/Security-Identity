@@ -267,7 +267,7 @@ A Microsoft Entra access review provides a structured, auditable process for dec
 
 1. Select **Access control (IAM)**, and then select the **Role assignments** tab.
 
-1. Search for **User3** and confirm that **User3** has both the **Contributor** assignment and a baseline read-only assignment with scope **This resource**.
+1. Search for **User3** and confirm that **User3** has the **Contributor** assignment.
 
     > **Important**: If the Contributor assignment is missing, stop here. The Lab Setup deployment did not receive the correct **User3 Object ID**, and there is no assignment to review. This is a setup issue, not role-assignment propagation.
 
