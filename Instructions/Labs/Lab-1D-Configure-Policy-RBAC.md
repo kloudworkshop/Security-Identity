@@ -83,7 +83,7 @@ This exercise should take approximately **60** minutes to complete.
 
 Azure Policy evaluates resources against defined rules and reports compliance without requiring changes to existing resources. A **Deny** effect policy blocks new non-compliant resources from being created; existing resources that already violate the policy appear as **Non-compliant** in the compliance report. You will assign the built-in **Require a tag on resources** policy to `sc500-lab1d-rg`, which will flag the pre-provisioned storage account (name starts with **`sc500lab1d`**) and **sc500-lab1d-vnet** virtual network as non-compliant because neither resource has an `Environment` tag.
 
-1. Sign in to the Azure portal `https://portal.azure.com` using your **User1** credentials.
+1. Sign in to the Azure portal `https://portal.azure.com` using your **User3** credentials.
 
 1. In the search bar, search for and select **`Policy`**.
 
